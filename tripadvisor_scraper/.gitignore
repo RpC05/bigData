@@ -1,0 +1,6 @@
+.scrapy/
+__pycache__/
+*.pyc
+*.egg-info/
+output/
+logs/

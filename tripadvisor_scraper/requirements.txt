@@ -1,0 +1,9 @@
+scrapy>=2.13.0
+scrapy-playwright>=0.0.44
+pandas>=2.3.0
+openpyxl>=3.1.0
+scrapy-fake-useragent>=1.4.0
+lxml>=6.0.0
+parsel>=1.10.0
+Twisted>=25.0.0
+pyOpenSSL>=25.0.0
